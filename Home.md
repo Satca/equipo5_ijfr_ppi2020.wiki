@@ -1,6 +1,4 @@
-
-
-**Proyecto pedagógico integrador**
+# Proyecto pedagógico integrador
 
  Emisora INEM 
 
