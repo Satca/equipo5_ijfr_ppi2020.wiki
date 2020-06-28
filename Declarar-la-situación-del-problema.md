@@ -1,0 +1,3 @@
+# Situación del problema
+
+“Los estudiantes pierden mucho tiempo del descanso al tener que dirigirse a la emisora de la institución Inem José Félix de Restrepo y no se conoce el orden de las canciones. El método para pedir canciones en la emisora escolar es yendo hasta la emisora presencialmente y debido a esto los estudiantes pierden mucho tiempo del descanso, el cual pueden aprovechar para ir al baño, comer o descansar”.
