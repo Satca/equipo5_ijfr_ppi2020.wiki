@@ -1,6 +1,3 @@
-# Validación de usuarios
+![Validación](https://i.ibb.co/zfbsfn7/validaci-n.jpg)# Validación de usuarios
 
-(Presionar abajo)
-
-->   [Validación](https://ibb.co/C0vB01M)
 
