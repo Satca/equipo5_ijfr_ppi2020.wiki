@@ -1,16 +1,15 @@
 # Interesados
 
-[Interesados](https://ibb.co/j4vX9gc)
+![Interesados](https://i.ibb.co/ryGrK4C/1.jpg)
 
 # Estudiantes 
 
-[Estudiantes de la institución](https://ibb.co/SRXkq3w)
+![Estudiantes](https://i.ibb.co/f4Y3mxd/2.jpg)
 
 # Encargados
 
-[Encargados de la emisora](https://ibb.co/RcHd2k5)
+![Encargados](https://i.ibb.co/Hqg37fJ/3.jpg)
 
 # Directivos
 
-[Directivos de la institución ](https://ibb.co/8NC85b3)
-
+![Directivos](https://i.ibb.co/wBk6W7H/4.jpg)
