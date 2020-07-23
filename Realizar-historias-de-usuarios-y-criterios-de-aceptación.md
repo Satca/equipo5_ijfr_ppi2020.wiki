@@ -1,5 +1,3 @@
-# Historias de usuarios y criterios de aceptación
-
 # Historias de usuarios 
 
 1) Como administrador quiero velar por la facilidad de acceso al sistema, para mayor comodidad y calidad.
