@@ -1,3 +1,3 @@
 # Prototipo de baja fidelidad
 
-[PrototipoBF](https://marvelapp.com/prototype/122fb239)
+[Prototipo de baja fidelidad](https://marvelapp.com/prototype/122fb239)
