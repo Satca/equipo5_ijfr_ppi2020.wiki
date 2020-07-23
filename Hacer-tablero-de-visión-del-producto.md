@@ -5,8 +5,4 @@ Es un sitio web de una emisora para los estudiantes que tienen como problema la 
 
 ## Descripción de visión
 
-(Presionar abajo)
-
--> [Descripción de visión](https://ibb.co/qdWsMgh)
-
 ![Descripción de visión](https://i.ibb.co/W6PyWz7/1.jpg)
