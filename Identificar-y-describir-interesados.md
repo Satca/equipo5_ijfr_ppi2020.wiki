@@ -11,5 +11,5 @@
 ![Encargados](https://i.ibb.co/Hqg37fJ/3.jpg)
 
 # Directivos
-
+[Directivos](https://i.ibb.co/wBk6W7H/4.jpg)
 ![Directivos](https://i.ibb.co/wBk6W7H/4.jpg)
