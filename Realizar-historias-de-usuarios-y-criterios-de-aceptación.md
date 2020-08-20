@@ -1,10 +1,10 @@
 # Historias de usuarios 
 
-1) Como usuario, quiero ver la lista de canciones, para saber cuando sonará la que pedí.
-2) Como usuario, quiero solicitar una canción, para que suene en la emisora.
-3) Como administrador quiero ver quienes piden la canción, para que no hayan bromas.
-4) Como usuario quiero solicitar una canción solo poniendo el nombre, para que sea más sencillo pedir las canciones.
-5) Como gerente quiero controlar del software, para facilitar la administración de la página.
+1) Como administrador quiero velar por la facilidad de acceso al sistema, para mayor comodidad y calidad.
+2) Como usuario deseo seleccionar una canción sin desplazarme, para no perder tanto tiempo movilizándome.
+3) Como docente deseo transmitir un informe, para dar información sobre un caso importante.
+4) Como usuario, quiero ver una lista de canciones favoritas, para elegir cual es mejor.
+5) Como gerente quiero facilidad del software, para facilitarme la selección de canciones. 
 
 # Criterios de aceptación
 
