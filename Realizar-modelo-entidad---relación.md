@@ -1,3 +1,3 @@
 # Modelo Entidad - relación
 
-![](https://i.ibb.co/BPQ6np6/MER.jpg)
+![](https://i.ibb.co/fCGR7zG/asa.jpg)
