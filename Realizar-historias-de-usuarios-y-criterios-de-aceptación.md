@@ -1,8 +1,8 @@
 # Historias de usuarios 
 
-1) Como administrador quiero velar por la facilidad de acceso al sistema, para mayor comodidad y calidad.
+1) Como usuario quiero pedir una canción para que suene.
 2) Como usuario deseo seleccionar una canción sin desplazarme, para no perder tanto tiempo movilizándome.
-3) Como usuario deseo transmitir un reporte, para dar de un objeto perdido.
+3) Como usuario deseo dar un reporte, para dar de un objeto perdido.
 4) Como usuario, quiero ver una lista de canciones favoritas, para elegir cual es mejor.
 5) Como usuario, quiero ver el top de canciones para tener una recomendación. 
 
