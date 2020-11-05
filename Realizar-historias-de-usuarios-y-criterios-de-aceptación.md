@@ -2,9 +2,9 @@
 
 1) Como administrador quiero velar por la facilidad de acceso al sistema, para mayor comodidad y calidad.
 2) Como usuario deseo seleccionar una canción sin desplazarme, para no perder tanto tiempo movilizándome.
-3) Como docente deseo transmitir un informe, para dar información sobre un caso importante.
+3) Como usuario deseo transmitir un reporte, para dar de un objeto perdido.
 4) Como usuario, quiero ver una lista de canciones favoritas, para elegir cual es mejor.
-5) Como gerente quiero facilidad del software, para facilitarme la selección de canciones. 
+5) Como usuario, quiero ver el top de canciones para tener una recomendación. 
 
 # Criterios de aceptación
 
