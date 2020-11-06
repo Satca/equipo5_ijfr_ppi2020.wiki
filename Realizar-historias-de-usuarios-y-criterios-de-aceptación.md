@@ -8,10 +8,10 @@
 
 # Criterios de aceptación
 
-1) Escuchar la canción que pedí en el descanso.
-Verificar que la canción solicitada si sea la que pedí.
-Verificar que la canción que solicité suene completa.
-Comprobar en la lista de canciones la canción que solicité.
+1)*  Escuchar la canción que pedí en el descanso.
+* Verificar que la canción solicitada si sea la que pedí.
+* Verificar que la canción que solicité suene completa.
+* Comprobar en la lista de canciones la canción que solicité.
 
 2) Comprobar que mi informe si suene en la emisora.
 Escuchar mi informe cuando acabe una canción.
