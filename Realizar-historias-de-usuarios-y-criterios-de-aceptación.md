@@ -1,37 +1,34 @@
 # Historias de usuarios 
 
-1) Como usuario quiero pedir una canción para que suene.
-2) Como usuario deseo seleccionar una canción sin desplazarme, para no perder tanto tiempo movilizándome.
-3) Como usuario deseo dar un reporte, para informar de un objeto perdido.
-4) Como usuario, quiero ver una lista de canciones favoritas, para elegir cual es mejor.
+1) Como usuario, quiero pedir una canción para que suene en la emisora.
+2) Como usuario, deseo informar sobre un objeto que haya perdido.
+3) Como usuario, quiero iniciar sesión con mi cuenta propia.
+4) Como usuario, quiero ver una lista de canciones favoritas, para ver el puesto de mi solicitud.
 5) Como usuario, quiero ver el top de canciones para tener una recomendación. 
 
 # Criterios de aceptación
 
-1) Visualizar la canción que pedí resaltada para poder diferenciarla en la lista.
-Verificar la calidad gráficamente, mandar alerta para sugerencias
-Verificar la rapidez del software para mayor comodidad
-Comprobar que el software sea sencillo para el cliente
+1) Escuchar la canción que pedí en el descanso.
+Verificar que la canción solicitada si sea la que pedí.
+Verificar que la canción que solicité suene completa.
+Comprobar en la lista de canciones la canción que solicité.
 
-2) comprobar la velocidad de petición de una canción en comparación al desplazamiento físico
-Comprobar que las canciones tengan el respeto estipulado por el manual de convivencia
-Comprobar que la petición de una canción sea rápida y sencilla
-Verificar que el software actué y envié una señal al instante de pedirlo
+2) Comprobar que mi informe si suene en la emisora.
+Escuchar mi informe cuando acabe una canción.
+Informar acerca de un objeto perdido.
+Escuchar otros reportes de objetos perdidos.
 
-3) comprobar que la información dada llegue a su destino
-Verificar que la información que se va a dar llegue rápido y seguro
-Permitir dar información sobre actos de la institución o informaciones importantes
-Permitir dar explicaciones sobre sucesos ocurridos
+3) Ingresar a la página con mi cuenta.
+Verificar que la cuenta ingresada si sea la mía.
+verificar que la contraseña no sea compartida con otras personas.
+Registrarme en la página si no tengo cuenta.
 
-4) permitir elegir entre canciones favoritas
-Verificar que estén expuestas las canciones favoritas de la comunidad INEM
-Comprobar que las canciones tengan el respeto estipulado por el manual de convivencia
-Verificar cual canción es la más solicitada por la comunidad INEM
-Comprobar las listas de canciones por género más pedidas
+4) Verificar que mi canción esté en la lista.
+Verificar los usuarios que pidieron las canciones.
+Comprobar que la lista este disponible.
+Comprobar que la lista de canciones esté actualizada.
 
-5) verificar que las peticiones lleguen rápido
-Comprobar que el sistema sea fácil y sencillo de utilizar
-Permitir dar anuncios sobre las canciones mediante el software
-Verificar que las canciones pedidas estén por orden de llegada
-Comprobar que las canciones tengan el respeto estipulado por el manual de convivencia
-Verificar que los usuarios estén más cómodos con este sistema
+5) Verificar que canción está en el top 1
+Verificar el nombre de la canción en el top 2
+Verificar que el top de canciones siempre esté actualizado.
+Comprobar cuantas solicitudes tienen las canciones del top.
