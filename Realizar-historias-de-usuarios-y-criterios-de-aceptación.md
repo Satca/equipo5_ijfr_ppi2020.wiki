@@ -8,7 +8,7 @@
 
 # Criterios de aceptación
 
-1)
+                     1)
 * Escuchar la canción que pedí en el descanso.
 * Verificar que la canción solicitada si sea la que pedí.
 * Verificar que la canción que solicité suene completa.
