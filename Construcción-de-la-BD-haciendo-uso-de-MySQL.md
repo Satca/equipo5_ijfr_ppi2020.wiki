@@ -1,1 +1,1 @@
-# Base de datos:
+# Base de datos:[SQL](https://github.com/Satca/equipo5_ijfr_ppi2020/blob/master/bd_emisora.sql)
