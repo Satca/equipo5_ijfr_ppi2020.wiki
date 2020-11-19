@@ -1,3 +1,1 @@
-# Base de datos
-
-![](https://i.ibb.co/2jBBfCX/bd.jpg)
+![base_de_datos](https://i.imgur.com/O7gB8Ls.png)
