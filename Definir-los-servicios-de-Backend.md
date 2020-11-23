@@ -1,1 +1,1 @@
-![servicios del backend](https://imgur.com/a/tQJFUSr)
+![modelo_logico](https://i.imgur.com/Ekm47cN.png)
