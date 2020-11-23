@@ -1,1 +1,1 @@
-![modelo_logico](https://i.imgur.com/Ekm47cN.png)
+![modelo_logico](https://imgur.com/a/tQJFUSr.png)
